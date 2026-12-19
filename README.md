@@ -1,5 +1,7 @@
 # Social Media Activity Analysis
-## Aplikacja do analizy aktywności w mediach społecznościowych
+*Original thesis title: Aplikacja do analizy aktywności
+w mediach społecznościowych*
+
 An interactive data analytics application developed as part of my
 engineering thesis at the West Pomeranian University of Technology
 in Szczecin.
@@ -40,4 +42,4 @@ Run the application:
 streamlit run Strona_Główna.py
 ```
 
-The application interface is in Polish.
+**The application interface is in Polish**
