@@ -1,13 +1,43 @@
-# Aplikacja_do_analizy_aktywnosci_w_mediach_spolecznosciowych
-## Application for analyzing social media activity
+# Social Media Activity Analysis
+## Aplikacja do analizy aktywności w mediach społecznościowych
+An interactive data analytics application developed as part of my
+engineering thesis at the West Pomeranian University of Technology
+in Szczecin.
 
-Projekt inżynierski zrealizowany w ramach pracy dyplomowej na Zachodniopomorskim Uniwersytecie Technologicznym w Szczecinie.
+The project explores relationships between social media usage,
+sleep, stress, physical activity and mental well-being using
+five datasets from Kaggle.
 
+## Features
 
-W katalogu projektu uruchom w terminalu polecenie: 
-* streamlit run Strona_Główna.py
-  
-Aplikacja powinna otworzyć się w przeglądarce internetowej
+- Comparison of personal screen time with other users.
+- Filtering by age group and social media platform.
+- Interactive visualizations of screen time and well-being.
+- Exploratory data analysis and data preparation using Python and SQL.
 
+## Technologies
 
-##### Do uruchomienia aplikacji potrzebna jest wcześniej zainstalowana biblioteka streamlit: pip install streamlit
+Python · Pandas · NumPy · SQL · Streamlit · Plotly ·
+Matplotlib · Seaborn · Jupyter Notebook
+
+## Getting started
+
+Install the required libraries:
+
+```bash
+pip install streamlit pandas plotly
+```
+
+Navigate to the application directory:
+
+```bash
+cd APLIKACJA_APPLICATION
+```
+
+Run the application:
+
+```bash
+streamlit run Strona_Główna.py
+```
+
+The application interface is in Polish.
